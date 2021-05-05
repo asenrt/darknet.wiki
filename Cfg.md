@@ -1,5 +1,3 @@
-# Added
-
 ## Net
 
 * map_calc_iterations 
